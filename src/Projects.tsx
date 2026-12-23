@@ -1,3 +1,4 @@
+
 // --- Projects Section ---
 import { motion } from "framer-motion";
 import { Badge } from "./components/ui/badge";
@@ -8,29 +9,29 @@ import { ArrowRight, Github } from "lucide-react";
 const projectsData = [
   {
     id: "1",
-    title: "Prime Palindrome Number:",
+    title: "Bone Tumor Detection System",
     description:
-      "Developed a Python program to check whether a given number is both a prime and a palindrome.A prime number is only divisible by 1 and itself.A palindromic number reads the same backward as forward (e.g., 131, 16361).The program combines logic for prime checking and string reversal to identify numbers that meet both conditions.",
+      "Developed a CNN-based model to classify bone X-ray, MRI, and histopathology images. Applied image preprocessing, resizing, normalization, and data augmentation. Achieved 94% combined classification accuracy across three imaging modalities. Integrated Grad-CAM visualization and prediction results into a Streamlit application.",
     imageUrl: "youtube.png",
-    technologies: ["Python", "Tkinter", "Algorithms"],
+    technologies: ["Python", "CNN", "PyTorch", "Streamlit", "Deep Learning"],
     // liveUrl: "#",
   },
   {
     id: "2",
-    title: "Book Management System",
+    title: "E-commerce Sales Dashboard",
     description:
-      "This System was created with the help of file management system and C as a coding language,   In this, We can add new book, check the books which are present, remove the books and at last, can withdraw.",
-      technologies: ["C", "File Handling", "Procedural Programming", "Command Line Interface"],
+      "Designed an interactive dashboard to monitor e-commerce sales performance and business KPIs. Created data relationships, calculated columns, and DAX measures to analyze sales, profit, regional performance, and customer payment behavior. Added drill-down analysis, slicers, and filters for interactive exploration.",
+    technologies: ["Power BI", "DAX", "Data Visualization", "Data Analytics"],
     imageUrl: "blog.png",
     liveUrl: "#",
     
   },
   {
     id: "3",
-    title: "Netflix Dashboard",
+    title: "Quiz Application - Java",
     description:
-      "Created an interactive dashboard to analyze Netflix's content library using data visualization tools. The dashboard displays insights like: Distribution of movies vs. TV shows,Most common ratings and genres,Year-wise content growth,Country-wise content availability,Detailed info on selected titles",
-    technologies: ["Total movies & TV shows by country","Distribution of content types","Ratings analysis","Top genres","Year-wise trends"],
+      "Built a console-based Java quiz application with multiple-choice questions and automatic answer validation. Implemented question handling and response validation using OOP concepts, arrays, loops, and conditional logic. Calculated and displayed user scores efficiently.",
+    technologies: ["Java", "OOP", "Arrays", "Loops", "Conditional Logic"],
     imageUrl: "Netflix.png",
     liveUrl: "#",
 
