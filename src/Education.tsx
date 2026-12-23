@@ -5,7 +5,7 @@ const educationData = [
     id: "1",
     degree: "Bachelor of Science in Computer Science",
     university: "Lovely Professional University",
-    date: "2022 - present",
+    date: "2022 - 2026",
     description:
       "Specialized in Data Science and Distributed Data Systems. Focused on designing scalable and high-performance analytics solutions that transform data into actionable insights.",
   },
