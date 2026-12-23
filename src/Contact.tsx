@@ -1,3 +1,4 @@
+
 import { Github, Linkedin, Mail } from "lucide-react";
 
 const Contact = () => {
@@ -42,7 +43,7 @@ const Contact = () => {
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg sm:text-xl"
                 >
-                  https://github.com/Sachinkumar132
+                  github.com/Sachinkumar132
                 </a>
               </div>
             </div>
