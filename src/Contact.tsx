@@ -37,12 +37,12 @@ const Contact = () => {
               <div className="flex items-center gap-4 justify-center lg:justify-start">
                 <Github className="w-6 h-6 text-purple-500 dark:text-purple-400" />
                 <a
-                  href="https://github.com/SachinYaduvanshi"
+                  href="https://github.com/Sachinkumar132"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg sm:text-xl"
                 >
-                  https://github.com/SachinYaduvanshi
+                  https://github.com/Sachinkumar132
                 </a>
               </div>
             </div>
