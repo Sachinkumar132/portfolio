@@ -12,7 +12,7 @@ const projectsData = [
     title: "Bone Tumor Detection System",
     description:
       "Developed a CNN-based model to classify bone X-ray, MRI, and histopathology images. Applied image preprocessing, resizing, normalization, and data augmentation. Achieved 94% combined classification accuracy across three imaging modalities. Integrated Grad-CAM visualization and prediction results into a Streamlit application.",
-    imageUrl: "youtube.png",
+    imageUrl: "/bonetumordetection.png",
     technologies: ["Python", "CNN", "PyTorch", "Streamlit", "Deep Learning"],
     // liveUrl: "#",
   },
@@ -22,7 +22,7 @@ const projectsData = [
     description:
       "Designed an interactive dashboard to monitor e-commerce sales performance and business KPIs. Created data relationships, calculated columns, and DAX measures to analyze sales, profit, regional performance, and customer payment behavior. Added drill-down analysis, slicers, and filters for interactive exploration.",
     technologies: ["Power BI", "DAX", "Data Visualization", "Data Analytics"],
-    imageUrl: "blog.png",
+    imageUrl: "/ecommerce-sales-dashboard.jpg",
     liveUrl: "#",
     
   },
@@ -32,7 +32,7 @@ const projectsData = [
     description:
       "Built a console-based Java quiz application with multiple-choice questions and automatic answer validation. Implemented question handling and response validation using OOP concepts, arrays, loops, and conditional logic. Calculated and displayed user scores efficiently.",
     technologies: ["Java", "OOP", "Arrays", "Loops", "Conditional Logic"],
-    imageUrl: "Netflix.png",
+    imageUrl: "/Java Quiz Application Showcase.png",
     liveUrl: "#",
 
   }
