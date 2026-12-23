@@ -1,11 +1,12 @@
-// --- About Section ---
+
+ // --- About Section ---
 import { motion } from "framer-motion";
 import { Button } from "./components/ui/button";
 import { Download, Mail } from "lucide-react";
 
 const About = () => {
   // Replace with your actual resume file path
-  const resumeUrl = "Sachincvu.pdf";
+  const resumeUrl = "sachin_resume1.pdf";
 
   return (
     <section
@@ -50,17 +51,22 @@ const About = () => {
             className="md:w-2/3 space-y-4 sm:space-y-6 text-gray-600 dark:text-gray-300"
           >
             <p className="text-lg sm:text-xl">
-              Hello! I'm Sachin, a passionate and results-oriented
-              Data Science Engineer.I have worked upon various visualization tools such as excel,tableau and currently i am working on power bi . 
-              I thrive on solving complex problems and crafting
-              scalable, efficient, and user-friendly solutions that make a real
-              impact. I have learned python,c,c++,r and java programing languages.
+              Hello! I'm Sachin, a Computer Science and Engineering graduate
+              from Lovely Professional University. I am passionate about
+              software development, problem-solving, and building practical
+              technology solutions. I have experience working with programming
+              languages such as Java, Python, C, and C++, along with SQL for
+              database management.
             </p>
             <p className="text-lg sm:text-xl">
-              Committed to writing clean, maintainable code and following
-              industry best practices, I focus on building solutions that are
-              not only technically sound but also optimized for performance and
-              usability. Let's create something amazing together!
+              I have worked on projects including a Bone Tumor Detection
+              System using AI and deep learning, an E-commerce Sales Dashboard
+              using Power BI, and a Java-based Quiz Application. I also have
+              experience with tools such as Excel, Tableau, and Power BI.
+              Having solved 500+ problems on LeetCode, I continuously work
+              on improving my data structures, algorithms, and coding skills.
+              I enjoy learning new technologies and creating efficient,
+              user-friendly solutions.
             </p>
             <div className="flex gap-4">
               {/* Resume Button */}
