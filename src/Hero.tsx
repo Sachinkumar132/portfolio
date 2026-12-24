@@ -1,4 +1,5 @@
-// --- Hero Section ---
+
+ // --- Hero Section ---
 
 import { motion } from "framer-motion";
 import { Button } from "./components/ui/button";
@@ -29,9 +30,11 @@ const Hero = () => {
             >
                 I&apos;m a{" "}
                 <span className="font-semibold text-blue-500 dark:text-teal-300">
-                    Data Scientist
+                    Software Engineer
                 </span>{" "}
-                specializing in visualization tools excel, tableau and power bi. Let&apos;s create something amazing together!
+                passionate about Java, Python, problem-solving, and building
+                impactful technology solutions. I enjoy turning ideas into
+                efficient applications and continuously exploring new technologies.
             </motion.p>
 
             {/* Buttons */}
