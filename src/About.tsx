@@ -36,7 +36,7 @@ const About = () => {
               <div className="absolute bottom-4 left-4 text-gray-800 dark:text-white">
                 <h3 className="text-xl font-semibold text-white">Sachin</h3>
                 <p className="text-sm text-white dark:text-gray-300">
-                  Data Scientist
+                  Software Engineer
                 </p>
               </div>
             </div>
