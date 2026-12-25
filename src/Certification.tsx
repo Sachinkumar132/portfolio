@@ -15,7 +15,7 @@ const certificationData = [
   {
     id: "2",
     title: "Data Structure and Algorithm",
-    organization: "Udemy",
+    organization: "neo colab",
     date: "2023",
     description:
       "Developed a strong understanding of data structures and algorithms, focusing on problem-solving techniques, time complexity, and optimization strategies.",
